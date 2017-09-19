@@ -1,5 +1,5 @@
 Mobile Controlled Home Security System 
-![](https://ibb.co/bOvPPQ)
+![(https://ibb.co/bOvPPQ)]
 
 A home security system that uses facial recognition through the user's mobile to implement system enabling and disabling.
 Features:
