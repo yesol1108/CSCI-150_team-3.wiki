@@ -1,6 +1,6 @@
 1. Introduction  
 
-This following parts of this section will provide an overview of the contents of this document.    
+ This following parts of this section will provide an overview of the contents of this document.    
      
    1.1 Purpose  
 This wiki will provide a detailed description of the project _LoanApp_, along with its design and management process. It will explain the purpose of the application and what it consists of. The following parts will describe the basics of the project and a more detailed description of the project will be broken down in upcoming sections.  
