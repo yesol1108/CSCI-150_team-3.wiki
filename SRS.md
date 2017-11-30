@@ -52,6 +52,6 @@ The system administrators will be able to manage the system as a whole to mainta
 ### _3.1.8 FR8 Mobile Application - Join Groups_
 ### DESC: In the "Joined Groups" tab, users shall be able to view and manage groups they have been added to. They shall receive a confirmation code when added to a group, prompting them to join. 
 ### DEP: FR6, FR7
-### 3.1.9 FR9 Mobile Application - Payment Transfers
+### _3.1.9 FR9 Mobile Application - Payment Transfers_
 ### DESC: The users shall complete transactions using a built-in PayPal transaction service. Users can complete transactions by sending to the user's unique PayPal username. 
 ### DEP: FR8
