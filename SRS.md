@@ -25,8 +25,7 @@ As the group is created, the group manager will be able to set up a sum for thei
 There will be two types of users interacting with the system - the application users and administrators. The application users will only be able to communication with the front-end of the user interface. They will be able to create their groups, manage them, and complete transactions. They will be able to manage payment breakdowns as well.
 
 The system administrators will be able to manage the system as a whole to maintain it but they will not have access to any of the user's personal information or their completed transactions. 
-   ## 2.4 Constraints      
-   ## 2.5 Assumptions 
+  
 # 3. Specific Requirements     
  ##  3.1 Interface Requirements       
    ###   3.1.1 User Interfaces     
@@ -34,37 +33,30 @@ The system administrators will be able to manage the system as a whole to mainta
    ### 3.1.3 Communication interfaces    
   ## 3.2 Functional Requirements  
 ### _3.2.1 FR1 - Downloading the Application_ 
-### DESC: The user will be able to download the application through play store or another android supporting app store. The application is a native android app and free for the user to download and install.
+### DESC: The user shall be able to download the application through play store or another android supporting app store. The application is a native android app and shall be free for the user to download and install.
 ### DEP: NONE
 ### _3.2.2 FR2 - Updating the Application_
 ### DESC: The user can also check for updates from the app store or allow automatic updates every time a new version is released. 
 ### DEP: FR1
 ### _3.2.3 FR3 User Registration - Mobile Application_ 
-### DESC: Once the user downloads the application, they will be able to register and create an account using their email and password. If the user chooses to register by number, they will receive a confirmation number to their number.
+### DESC: Once the user downloads the application, they shall be able to register and create an account using their email and password. If the user chooses to register by number, they shall receive a confirmation number to their number.
 ### DEP: FR1
 ### _3.2.4 FR4 User Login - Mobile Application_
-### DESC: If the user has a valid account with the application, they should be able to log in. The user's information will be stored for future logins. 
+### DESC: If the user has a valid account with the application, they shall be able to log in. The user's information will be stored for future logins. 
 ### DEP: FR1, FR3
 ### _3.2.5 FR5 Retrieve Password_
-### DESC: If the user has an account and forgets their password, they will receive an email containing a link with it.
+### DESC: If the user has an account and forgets their password, they shall receive an email containing a link with it.
 ### DEP: FR3
 ### _3.2.6 FR6 Mobile Application - Manage Groups_
-### DESC: The first page of the application that will be displayed to the users will be a page for group managements. There are two tabs, one labeled "Created Groups" and the other labeled "Joined Groups".
+### DESC: The first page of the application displayed to the users shall be a page for group managements. There are two tabs, one labeled "Created Groups" and the other labeled "Joined Groups".
 ### DEP: FR4
 ### _3.2.7 FR7 Mobile Application - Create Groups_
-### DESC: In the "Created Groups" tab, users will be able to create their own groups where they will be assigned as the group manager of that group. Users will be able to add other users to the group by looking them up by username or number. Once the group is officially created with its members, the group manager will no longer be able to add other users. This tab will also list the groups the user has created. 
+### DESC: In the "Created Groups" tab, users shall be able to create their own groups where they will be assigned as the group manager of that group. Users shall be able to add other users to the group by looking them up by username or number. Once the group is officially created with its members, the group manager should no longer be able to add other users. This tab will also list the groups the user has created. 
 ### DEP: FR6
 ### _3.2.8 FR8 Mobile Application - Join Groups_
-### DESC: In the "Joined Groups" tab, users will be view and manage groups they have been added to. They should receive a confirmation code when added to a group, prompting them to join. 
+### DESC: In the "Joined Groups" tab, users shall be able to view and manage groups they have been added to. They shall receive a confirmation code when added to a group, prompting them to join. 
 ### DEP: FR6, FR7
-### 3.2.9 FR9
+### 3.2.9 FR9 
    ## 3.3 Software Attributes 
 
 
-App Features 
-* User Account and Login 
-* User Controlled Groups
-* Payment Tracking
-* Payment Reminder
-* In-app User Chat
-* Secured Payment Methods (Encryption)
